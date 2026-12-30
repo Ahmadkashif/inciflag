@@ -1,0 +1,61 @@
+{
+ "banned or limited substances": {
+  "comma": {
+   "tried": 98,
+   "tool": 97,
+   "plain search": 98
+  },
+  "digit": {
+   "tried": 95,
+   "tool": 95,
+   "plain search": 10
+  },
+  "drop": {
+   "tried": 106,
+   "tool": 105,
+   "plain search": 8
+  },
+  "letter": {
+   "tried": 111,
+   "tool": 110,
+   "plain search": 1
+  },
+  "space": {
+   "tried": 92,
+   "tool": 92,
+   "plain search": 15
+  },
+  "swap": {
+   "tried": 98,
+   "tool": 93,
+   "plain search": 7
+  },
+  "all": {
+   "tried": 600,
+   "tool": 592,
+   "plain search": 139
+  }
+ },
+ "unlisted colors": {
+  "comma": {
+   "tried": 116,
+   "tool": 116,
+   "plain search": 116
+  },
+  "letter": {
+   "tried": 194,
+   "tool": 194,
+   "plain search": 0
+  },
+  "space": {
+   "tried": 290,
+   "tool": 289,
+   "plain search": 0
+  },
+  "all": {
+   "tried": 600,
+   "tool": 599,
+   "plain search": 116
+  }
+ }
+}

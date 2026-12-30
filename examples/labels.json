@@ -1,0 +1,47 @@
+{
+ "licence": "The labels with a barcode contain information from Open Beauty Facts (https://world.openbeautyfacts.org), made available under the Open Database License (ODbL) 1.0. The label without a barcode was invented for this demo.",
+ "labels": [
+  {
+   "title": "Shower gel",
+   "about": "shower gel",
+   "barcode": "4010355339959",
+   "source": "https://world.openbeautyfacts.org/product/4010355339959",
+   "text": "Aqua, Sodium Laureth Sulfate, Cacamidopropyl Betaine, Sodum Chloride, Coco-Glucoside, Glyceryl Oleate, Glycerin, Hydrogenated Starch Hydrolysate, Panthenol, Opuntia Ficus-Indica Stem Extract, Polyquaternium-7, Citric Acid, Sodium Sulfate, Hydrogenated Palm Glycerides Citrate, Tocopherol, Parfum, Limone, Linalool, Benzyl Benzoate, Sodium Benzoate, Phenoxyethanol, CI 47005, CI 45100."
+  },
+  {
+   "title": "Children's toothpaste",
+   "about": "toothpaste",
+   "barcode": "3577056010033",
+   "source": "https://world.openbeautyfacts.org/product/3577056010033",
+   "text": "HYDROGENATED STARCH HYDROLYSE WATER (AUA). HYDRATED SILICA. ANISE ALCOhC BENZYL ALCOHOL CELLULOSE GUM. Cl 42051. FLAVOF (AROMA). NICOTINYL ALCOHOL HF. PEG-12. ETHER. DIMETHICONE. SODIUM BENZOATE. SODIUM LAUROYL SARCOSINATE. SODIUM PROPIONATE. SODIUM SACCHARIN. TETRASODIUM EDTA."
+  },
+  {
+   "title": "Eye pad mask",
+   "about": "eye mask, eye cream",
+   "barcode": "4260199896983",
+   "source": "https://world.openbeautyfacts.org/product/4260199896983",
+   "text": "Glycerin, Carrageenan, 1,2-Hexanediol, Xanthan Gum, Propylene Glycol, Sodium Benzoate, Citrullus Lanatus Fruit Extract, Citrulline, Caprylyl Glycol, Potassium Sorbate, Butylene Glycol, Caprylhydroxamic Acid, Sodium Hyaluronate, Carica Papaya Fruit Extract, CI 15985, CI 77007, CI 77891, CI 73360, CI 77492, CI 74160, Parfum, Polysorbate 80, Caprylyl Glycol"
+  },
+  {
+   "title": "Eye make-up remover",
+   "about": "eye makeup remover",
+   "barcode": "3433422401907",
+   "source": "https://world.openbeautyfacts.org/product/3433422401907",
+   "text": "AQUA/WATER - ISODODECANE - ISOPROPYL  PALMITATE - POTASSIUM PHOSPHATE - SODIUM CHLORlDE - POLOXAMER 184 - DIPOTASSIUM PHOSPHATE - HEXYLENE GLYCOL - POLYAMINOPROPYL BlGUANlDE - CI 61565 / GREEN 6 (CODE FIL: B3591/3)"
+  },
+  {
+   "title": "Mouthwash",
+   "about": "mouthwash",
+   "barcode": "8003170092068",
+   "source": "https://world.openbeautyfacts.org/product/8003170092068",
+   "text": "Aqua, Alcohol Denat., Glycerin, Hydrogenated Starch Hydrolysate, PEG-40 Hydrogenated Castor Oil, Aroma, Xylitol, Eucalyptus Globulus Leaf Oil, Cetylpyridinium Chloride, Menthol, Sodium Fluoride, Sodium Saccharin, Sodium Gluconate, Phenoxyethanol, Potassium Sorbate, Citric Acid, CI 19140, CI 42051"
+  },
+  {
+   "title": "Invented spray",
+   "about": "aerosol deodorant spray",
+   "barcode": null,
+   "source": null,
+   "text": "Ingredients: Butane, Alcohol Denat., Aluminum Zirconium Tetrachlorohydrex GLY, Methy1ene Ch1oride, Chlorofrom, Hexachlorophene 0.05%, Talc, Parfum. Contains no CFC."
+  }
+ ]
+}
