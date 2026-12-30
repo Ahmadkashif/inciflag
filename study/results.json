@@ -1,0 +1,100 @@
+{
+ "labels": 13026,
+ "labels sold in the US": 2015,
+ "restricted items": {
+  "judged": 645,
+  "really on the label": 638,
+  "tool": {
+   "flagged": 629,
+   "correct": 628,
+   "precision": 0.9984,
+   "found of all": 0.9843
+  },
+  "plain": {
+   "flagged": 556,
+   "correct": 555,
+   "precision": 0.9982,
+   "found of all": 0.8699
+  },
+  "bare": {
+   "flagged": 640,
+   "correct": 633,
+   "precision": 0.9891,
+   "found of all": 0.9922
+  }
+ },
+ "pieces": {
+  "comma pieces": 250060,
+  "exact lookup knows": 192163,
+  "tool pieces": 277455,
+  "tool": {
+   "exact": 225824,
+   "split": 15549,
+   "unknown": 30580,
+   "repaired": 5236,
+   "unclear": 266
+  }
+ },
+ "hard pieces that name an ingredient": 123,
+ "hard names": {
+  "tool": {
+   "partly": 13,
+   "right": 81,
+   "rightly silent": 35,
+   "silent": 26,
+   "wrong": 5
+  },
+  "closest spelling": {
+   "right": 43,
+   "rightly silent": 37,
+   "silent": 76,
+   "wrong": 4
+  }
+ },
+ "labels with a flag": {
+  "all": {
+   "any flag": 634,
+   "unlisted": 516,
+   "limited": 77,
+   "unreadable": 44,
+   "ask": 10
+  },
+  "US": {
+   "any flag": 22,
+   "unlisted": 8,
+   "ask": 6,
+   "limited": 4,
+   "unreadable": 4
+  }
+ },
+ "most common": {
+  "all": {
+   "CI 74160 (Phthalocyanine blue)": 129,
+   "CI 42051 (Patent Blue V)": 106,
+   "CI 16255 (Ponceau 4R)": 91,
+   "CI 74260 (Polychloro copper phthalocyanine)": 68,
+   "CI 14720 (Carmoisine)": 53,
+   "CI 45100 (Acid Red 52)": 34,
+   "CI 28440 (Brilliant Black 1)": 32,
+   "CI 16185 (Amaranth)": 22,
+   "D&C BLACK NO. 2": 19,
+   "CI 12490 (Pigment Red 5)": 14,
+   "CI 11680 (Pigment Yellow 1)": 11,
+   "CHLOROPHYLLIN-COPPER COMPLEX": 10
+  },
+  "US": {
+   "cattle": 6,
+   "D&C BLACK NO. 2": 2,
+   "CI 45100 (Acid Red 52)": 2,
+   "CI 42051 (Patent Blue V)": 2,
+   "CI 18035": 1,
+   "CI 08940": 1,
+   "CI 25317": 1,
+   "CI 16095": 1,
+   "CI 16255 (Ponceau 4R)": 1,
+   "CI 77861 (Tin oxide)": 1,
+   "CI 28440 (Brilliant Black 1)": 1,
+   "CI 74160 (Phthalocyanine blue)": 1
+  }
+ }
+}
